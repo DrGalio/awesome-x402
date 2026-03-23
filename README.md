@@ -263,7 +263,7 @@ Full working examples and templates.
 - REST API with Auth Pricing - SIWE + dynamic pricing.
 - [PortsideLabs Places API](https://portsidelabs-x402-places-536698811508.us-west1.run.app) - Google Places API v1 proxy with x402 pay-per-request access. Exposes place detail lookup and full-text search via USDC micropayments on Base mainnet and Solana mainnet. $0.001 USDC per call.
 - [PortsideLabs KoinChappie](https://portsidelabs-x402-koinchappie-536698811508.us-west1.run.app) - Crypto signals API with x402 pay-per-request. Returns bull and bear signals for the top 10 cryptocurrencies by market cap across 8 timeframes (1m–1D) using SMA(14). Single-coin lookup supports any CryptoCompare symbol. USDC micropayments on Base mainnet and Solana mainnet. $0.001 USDC per call.
-- [Demaciains AI Agent API](https://xpay-server.vercel.app) - 19 pay-per-use AI tools via x402 on Base: AI content detection, email verification, company enrichment, web intelligence, plagiarism detection, SEO audit, B2B lead scoring, social media audit, and more. $2.44 USDC per call. MCP server available via `npx demaciains-mcp`. [GitHub](https://github.com/DrGalio/demaciains-paywall)
+- [Demaciains AI Agent API](https://xpay-server.vercel.app) - 19 pay-per-use AI tools via x402 on Base: AI content detection, email verification, company enrichment, web intelligence, plagiarism detection, SEO audit, B2B lead scoring, social media audit, and more. $2.44 USDC per call. MCP server available via `npx demaciains-mcp`. [GitHub](https://github.com/DrGalio/demaciains-api)
 
 ### Client Examples
 
